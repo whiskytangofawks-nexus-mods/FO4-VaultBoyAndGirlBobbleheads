@@ -1,0 +1,19 @@
+{
+  "ModKey": "VaultGirlDistribution.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "MasterReferences": [
+      {
+        "Master": "RandomValuablesRedux.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "ClassicBobbleheads.esl",
+        "FileSize": 0
+      }
+    ]
+  }
+}

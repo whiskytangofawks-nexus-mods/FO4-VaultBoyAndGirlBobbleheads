@@ -72,21 +72,6 @@
         },
         {
           "MutagenObjectType": "ScriptObjectProperty",
-          "Name": "hackerHolotapeProtectron",
-          "Object": "1680E3:Fallout4.esm"
-        },
-        {
-          "MutagenObjectType": "ScriptObjectProperty",
-          "Name": "hackerHolotapeSpotlight",
-          "Object": "1128BC:Fallout4.esm"
-        },
-        {
-          "MutagenObjectType": "ScriptObjectProperty",
-          "Name": "hackerHolotapeTurret",
-          "Object": "108B55:Fallout4.esm"
-        },
-        {
-          "MutagenObjectType": "ScriptObjectProperty",
           "Name": "Intelligence",
           "Object": "0002C6:Fallout4.esm"
         },
@@ -104,16 +89,6 @@
           "MutagenObjectType": "ScriptObjectProperty",
           "Name": "Pipfall_HolotapeGame",
           "Object": "072802:Fallout4.esm"
-        },
-        {
-          "MutagenObjectType": "ScriptObjectProperty",
-          "Name": "pModScrapScalar_Rare",
-          "Object": "2074A6:Fallout4.esm"
-        },
-        {
-          "MutagenObjectType": "ScriptObjectProperty",
-          "Name": "pModScrapScalar_Uncommon",
-          "Object": "2074A5:Fallout4.esm"
         },
         {
           "MutagenObjectType": "ScriptObjectProperty",
@@ -144,6 +119,31 @@
           "MutagenObjectType": "ScriptObjectProperty",
           "Name": "ZetaInvaders_HolotapeGame",
           "Object": "072803:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "hackerHolotapeProtectron",
+          "Object": "1680E3:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "hackerHolotapeSpotlight",
+          "Object": "1128BC:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "hackerHolotapeTurret",
+          "Object": "108B55:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "pModScrapScalar_Rare",
+          "Object": "2074A6:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "pModScrapScalar_Uncommon",
+          "Object": "2074A5:Fallout4.esm"
         }
       ]
     },

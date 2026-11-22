@@ -5,10 +5,13 @@
     "Flags": [
       "Small"
     ],
-    "Stats": {
-      "NextFormID": 80
-    },
     "Author": "HcGxGrill",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ],
     "INTV": "0x01000000"
   }
 }

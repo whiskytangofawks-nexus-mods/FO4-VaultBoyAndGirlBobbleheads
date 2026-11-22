@@ -29,7 +29,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x9B1B00",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
@@ -43,7 +42,6 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x9B1B00",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
