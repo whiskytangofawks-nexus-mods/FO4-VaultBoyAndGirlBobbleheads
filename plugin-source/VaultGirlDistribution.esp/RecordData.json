@@ -7,11 +7,11 @@
     ],
     "MasterReferences": [
       {
-        "Master": "RandomValuablesRedux.esp",
+        "Master": "ClassicBobbleheads.esl",
         "FileSize": 0
       },
       {
-        "Master": "ClassicBobbleheads.esl",
+        "Master": "RandomValuablesRedux.esp",
         "FileSize": 0
       }
     ]
