@@ -1,6 +1,6 @@
 {"version":1,"steps":[
 {"compile":["ClassicBobbleheads.esl","VaultGirlDistribution.esp"]},
-{"copy":["fomod"]},
+{"copy":["fomod","Fourville Edition"]},
 {"command":["zip","-q","-r","-X","-FS","${source}/release.zip","."]},
 {"fomod":true}
 ]}
