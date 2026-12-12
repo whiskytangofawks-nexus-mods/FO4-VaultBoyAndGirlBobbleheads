@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Vault Boy and Girl Bobbleheads</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Edition">
+			<optionalFileGroups order="Explicit">
+				<group name="Edition" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="Standard">
+							<description>Adds the Vault Girl bobbleheads. It replaces Capital Wasteland Bobbleheads' ClassicBobbleheads.esl, so it must win over that mod.</description>
+							<files>
+								<file source="ClassicBobbleheads.esl" destination="ClassicBobbleheads.esl"/>
+							</files>
+							<conditionFlags>
+								<flag name="edition">Standard</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Recommended"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Vault4.esp" state="Active"/>
+											</dependencies>
+											<type name="Optional"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Fourville Edition">
+							<description>Turns Fourville's Vault 4 bobbleheads into Vault Girl bobbleheads. It replaces Capital Wasteland Bobbleheads' ClassicBobbleheads.esl, so it must win over that mod. Needs Vault4.esp.</description>
+							<files>
+								<file source="Fourville Edition/ClassicBobbleheads.esl" destination="ClassicBobbleheads.esl"/>
+							</files>
+							<conditionFlags>
+								<flag name="edition">Fourville</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Vault4.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Patches">
+			<optionalFileGroups order="Explicit">
+				<group name="Patches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Random Valuables Redux">
+							<description>Adds the Vault Girl bobbleheads to Random Valuables Redux's bobblehead spawns. Standard edition only. Needs RandomValuablesRedux.esp.</description>
+							<files>
+								<file source="VaultGirlDistribution.esp" destination="VaultGirlDistribution.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="RandomValuablesRedux.esp" state="Active"/>
+												<flagDependency flag="edition" value="Standard"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>
