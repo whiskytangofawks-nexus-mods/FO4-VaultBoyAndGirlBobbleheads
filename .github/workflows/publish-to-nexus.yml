@@ -85,7 +85,7 @@ jobs:
           file_id: ${{ env.file_id }}
           filename: ${{ env.zip }}
           display_name: ${{ env.name }}
-          description: ${{ env.description }}
+          description: "The Vault Boy and Girl bobbleheads, with an installer: the standard bobbleheads or the Fourville Edition, and the Random Valuables Redux patch. It replaces Capital Wasteland Bobbleheads' plugin, which it needs. The requirements list the mods of every option: each option needs only its own, and the installer offers an option only when its mods are active."
           primary_mod_manager_download: ${{ env.primary }}
           version: ${{ env.version }}
           changelog: ${{ github.event.release.body }}
