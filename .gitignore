@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/Vault\ Boy\ and\ Girl\ Bobbleheads.manifest.json
+!/.github/
+!/.github/**
