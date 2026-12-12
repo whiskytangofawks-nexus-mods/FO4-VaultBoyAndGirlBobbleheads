@@ -1,3 +1,6 @@
 {"version":1,"steps":[
-{"compile":["ClassicBobbleheads.esl","VaultGirlDistribution.esp"]}
+{"compile":["ClassicBobbleheads.esl","VaultGirlDistribution.esp"]},
+{"copy":["fomod"]},
+{"command":["zip","-q","-r","-X","-FS","${source}/release.zip","."]},
+{"fomod":true}
 ]}
